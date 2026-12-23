@@ -4,12 +4,12 @@
     "https://www.cbn.gov.ng/api/GetAllExchangeRates?format=json",
     "https://www.cbn.gov.ng/api/GetAllNFEM_Rates"
   ],
-  "generated_at": "2026-11-26T16:31:06+00:00",
-  "rates_rows": 62657,
-  "nfem_rows": 492,
+  "generated_at": "2026-12-23T13:14:17+00:00",
+  "rates_rows": 62891,
+  "nfem_rows": 510,
   "anomalies": 116,
   "first_date": "2001-12-10",
-  "last_date": "2026-11-26",
+  "last_date": "2026-12-22",
   "currencies": [
     "AED",
     "CHF",
